@@ -1,6 +1,6 @@
 # Índice de estudio — TryHackMe · Blue Team / SOC N1
 
-**Actualizado:** 16 de noviembre de 2026 · **Rama:** `main`
+**Actualizado:** 1 de diciembre de 2026 · **Rama:** `main`
 
 Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se separan las prácticas realmente ejecutadas de los ejemplos propuestos para practicar más adelante. Cada documento incluye explicaciones, siglas, errores y preguntas para repaso.
 
@@ -18,6 +18,7 @@ Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se s
 | 10 | [Nmap: The Basics](nmap-basics-guia-soc.md) | Objetivos y subredes (CIDR, máscaras, bloques), segmentación, descubrimiento, tipos de escaneo, -sV/-O/-A, timing, reportes, lecturas SOC, errores propios |
 | 11 | [Cryptography Basics](cryptography-basics-guia-soc.md) | Vocabulario, Kerckhoffs, César y fuerza bruta, simétrico vs asimétrico (truco de nombres), XOR y módulo, lectura SOC |
 | 12 | [Public Key Cryptography Basics](public-key-cryptography-guia-soc.md) | Regla ocultar/firmar, RSA, Diffie-Hellman, claves SSH (permisos, clave cifrada, authorized_keys), firmas, certificados, GPG |
+| 13 | [Hashing Basics](hashing-basics-guia-soc.md) | Funciones hash, colisiones y efecto palomar; sal y rainbow tables; reconocer hashes (`/etc/shadow`, prefijos `$6$`/`$2a$`, SAM/NTLM); crackeo con hashcat y John (GPU vs CPU, elección de herramienta); integridad y HMAC; hashing vs encoding vs cifrado; lectura SOC (T1003/T1110, Base64 en PowerShell); errores propios |
 
 ## Cómo estudiar sin limitarse a copiar
 
