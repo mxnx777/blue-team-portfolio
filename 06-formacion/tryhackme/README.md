@@ -1,6 +1,6 @@
 # Índice de estudio — TryHackMe · Blue Team / SOC N1
 
-**Actualizado:** 1 de diciembre de 2026 · **Rama:** `main`
+**Actualizado:** 2 de diciembre de 2026 · **Rama:** `main`
 
 Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se separan las prácticas realmente ejecutadas de los ejemplos propuestos para practicar más adelante. Cada documento incluye explicaciones, siglas, errores y preguntas para repaso.
 
@@ -19,6 +19,8 @@ Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se s
 | 11 | [Cryptography Basics](cryptography-basics-guia-soc.md) | Vocabulario, Kerckhoffs, César y fuerza bruta, simétrico vs asimétrico (truco de nombres), XOR y módulo, lectura SOC |
 | 12 | [Public Key Cryptography Basics](public-key-cryptography-guia-soc.md) | Regla ocultar/firmar, RSA, Diffie-Hellman, claves SSH (permisos, clave cifrada, authorized_keys), firmas, certificados, GPG |
 | 13 | [Hashing Basics](hashing-basics-guia-soc.md) | Funciones hash, colisiones y efecto palomar; sal y rainbow tables; reconocer hashes (`/etc/shadow`, prefijos `$6$`/`$2a$`, SAM/NTLM); crackeo con hashcat y John (GPU vs CPU, elección de herramienta); integridad y HMAC; hashing vs encoding vs cifrado; lectura SOC (T1003/T1110, Base64 en PowerShell); errores propios |
+| 14 | [John the Ripper: The Basics](john-the-ripper-basics-guia-soc.md) | Modos de John (wordlist, single, reglas); identificar vs forzar formato (auto-detect no confiable); NTLM (`nt`); `/etc/shadow` con `unshadow`; single crack mode y GECOS; reglas personalizadas; ZIP/RAR/SSH con `zip2john`/`rar2john`/`ssh2john`; lectura SOC (T1003/T1110/T1550/T1552); errores propios |
+| 15 | [CVE-2024-21413 (Outlook Moniker Link)](cve-2024-21413-moniker-link-guia-soc.md) | Análisis Blue Team de un CVE crítico (9.8): fuga de credenciales NTLM en Outlook; cómo funciona (`file://` + `!`, SMB, netNTLMv2); cadena de ataque; **detección** con regla YARA y SMB saliente; **remediación** (parche, firewall, control compensatorio); conexión con John |
 
 ## Cómo estudiar sin limitarse a copiar
 
