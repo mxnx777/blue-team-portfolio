@@ -1,6 +1,6 @@
 # Índice de estudio — TryHackMe · Blue Team / SOC N1
 
-**Actualizado:** 2 de diciembre de 2026 · **Rama:** `main`
+**Actualizado:** 3 de diciembre de 2026 · **Rama:** `main`
 
 Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se separan las prácticas realmente ejecutadas de los ejemplos propuestos para practicar más adelante. Cada documento incluye explicaciones, siglas, errores y preguntas para repaso.
 
@@ -21,6 +21,7 @@ Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se s
 | 13 | [Hashing Basics](hashing-basics-guia-soc.md) | Funciones hash, colisiones y efecto palomar; sal y rainbow tables; reconocer hashes (`/etc/shadow`, prefijos `$6$`/`$2a$`, SAM/NTLM); crackeo con hashcat y John (GPU vs CPU, elección de herramienta); integridad y HMAC; hashing vs encoding vs cifrado; lectura SOC (T1003/T1110, Base64 en PowerShell); errores propios |
 | 14 | [John the Ripper: The Basics](john-the-ripper-basics-guia-soc.md) | Modos de John (wordlist, single, reglas); identificar vs forzar formato (auto-detect no confiable); NTLM (`nt`); `/etc/shadow` con `unshadow`; single crack mode y GECOS; reglas personalizadas; ZIP/RAR/SSH con `zip2john`/`rar2john`/`ssh2john`; lectura SOC (T1003/T1110/T1550/T1552); errores propios |
 | 15 | [CVE-2024-21413 (Outlook Moniker Link)](cve-2024-21413-moniker-link-guia-soc.md) | Análisis Blue Team de un CVE crítico (9.8): fuga de credenciales NTLM en Outlook; cómo funciona (`file://` + `!`, SMB, netNTLMv2); cadena de ataque; **detección** con regla YARA y SMB saliente; **remediación** (parche, firewall, control compensatorio); conexión con John |
+| 16 | [Metasploit (Introduction + Exploitation)](metasploit-guia-soc.md) | Ciclo completo de una intrusión (recon → identificar → `check` → explotar → `migrate` → post-explotación); msfconsole, EternalBlue y msfvenom (payload → handler → sesión); **lectura SOC** con IoCs (puerto 4444, T1003/T1055, firma SMBv1, descarga+ejecución de `.elf`); mentalidad de resolución de problemas |
 
 ## Cómo estudiar sin limitarse a copiar
 
