@@ -9,6 +9,7 @@ Cada caso sigue la [plantilla estándar](PLANTILLA-CASO-SOC.md). Los casos nuevo
 | [LAB-SOC-2026-002](LAB-SOC-2026-002-escaneo-smb-listen-vs-filtered.md) | 2026-10-30 | Escaneo SMB: LISTEN en el endpoint, `filtered` en Nmap | Laboratorio BLUELAB | T1046 | Correlación red ↔ endpoint ↔ firewall |
 | [LAB-SOC-2026-003](LAB-SOC-2026-003-fallo-kerberos-4771-brecha-visibilidad.md) | 2026-08-26 | Fallo Kerberos invisible: brecha de auditoría en el DC | Laboratorio BLUELAB | T1110.001 | Detectar y corregir brechas de visibilidad |
 | [LAB-SOC-2026-004](LAB-SOC-2026-004-triage-alertas-wazuh-falsos-positivos.md) | 2026-08-27 | Triage de alertas Wazuh: falsos positivos del propio agente | Laboratorio BLUELAB | T1087 · T1070.004 | Triage y clasificación de alertas SIEM |
+| [LAB-SOC-2026-005](LAB-SOC-2026-005-fuerza-bruta-smb-escalada-brecha-4732.md) | 2026-12-04 | Fuerza bruta SMB contra cuenta local, escalada a Administradores y brecha de auditoría (4732) | Laboratorio BLUELAB | T1046 · T1110.001 · T1098 | Cadena ataque→detección + detectar y corregir brecha de visibilidad |
 
 ## Próximos casos (en preparación)
 

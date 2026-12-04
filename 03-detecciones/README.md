@@ -11,6 +11,8 @@ Catálogo de lógica de detección del laboratorio. Cada fila indica su **estado
 | DET-003 | Escaneo de puertos interno | `pfirewall.log` (DROP) | T1046 | ⏳ Lógica propuesta; evidencia del DROP confirmada, falta ingestarla en Wazuh | [LAB-SOC-2026-002](../01-casos-soc/LAB-SOC-2026-002-escaneo-smb-listen-vs-filtered.md) |
 | DET-004 | Password spraying / fuerza bruta en Kerberos | Security del DC, EID 4771 `0x18` | T1110.001 / .003 | ⏳ Evento confirmado; falta la regla de correlación en Wazuh | [LAB-SOC-2026-003](../01-casos-soc/LAB-SOC-2026-003-fallo-kerberos-4771-brecha-visibilidad.md) |
 | DET-005 | Reconocimiento web automatizado | Access log de Apache | T1595.003 | ⏳ Lógica propuesta | [SOC-001](../01-casos-soc/SOC-001-reconocimiento-web-apache.md) |
+| DET-006 | Fuerza bruta SMB contra cuenta local | Security del endpoint, EID 4625 `LogonType 3` `0xC000006A` | T1110.001 | ✅ Validada (ataque real + 7×4625 y el 4624 del compromiso en Wazuh) | [LAB-SOC-2026-005](../01-casos-soc/LAB-SOC-2026-005-fuerza-bruta-smb-escalada-brecha-4732.md) |
+| DET-007 | Alta en grupo Administradores local | Security del endpoint, EID 4732/4733 sobre `S-1-5-32-544` | T1098 | ✅ Validada tras cerrar la brecha de auditoría (*Security Group Management*) | [LAB-SOC-2026-005](../01-casos-soc/LAB-SOC-2026-005-fuerza-bruta-smb-escalada-brecha-4732.md) |
 
 ## Configuración de telemetría
 
