@@ -1,6 +1,6 @@
 # Índice de estudio — TryHackMe · Blue Team / SOC N1
 
-**Actualizado:** 3 de diciembre de 2026 · **Rama:** `main`
+**Actualizado:** 9 de diciembre de 2026 · **Rama:** `main`
 
 Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se separan las prácticas realmente ejecutadas de los ejemplos propuestos para practicar más adelante. Cada documento incluye explicaciones, siglas, errores y preguntas para repaso.
 
@@ -22,6 +22,7 @@ Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se s
 | 14 | [John the Ripper: The Basics](john-the-ripper-basics-guia-soc.md) | Modos de John (wordlist, single, reglas); identificar vs forzar formato (auto-detect no confiable); NTLM (`nt`); `/etc/shadow` con `unshadow`; single crack mode y GECOS; reglas personalizadas; ZIP/RAR/SSH con `zip2john`/`rar2john`/`ssh2john`; lectura SOC (T1003/T1110/T1550/T1552); errores propios |
 | 15 | [CVE-2024-21413 (Outlook Moniker Link)](cve-2024-21413-moniker-link-guia-soc.md) | Análisis Blue Team de un CVE crítico (9.8): fuga de credenciales NTLM en Outlook; cómo funciona (`file://` + `!`, SMB, netNTLMv2); cadena de ataque; **detección** con regla YARA y SMB saliente; **remediación** (parche, firewall, control compensatorio); conexión con John |
 | 16 | [Metasploit (Introduction + Exploitation)](metasploit-guia-soc.md) | Ciclo completo de una intrusión (recon → identificar → `check` → explotar → `migrate` → post-explotación); msfconsole, EternalBlue y msfvenom (payload → handler → sesión); **lectura SOC** con IoCs (puerto 4444, T1003/T1055, firma SMBv1, descarga+ejecución de `.elf`); mentalidad de resolución de problemas |
+| 17 | [Metasploit: Meterpreter](metasploit-meterpreter-guia-soc.md) | Post-explotación in-memory: flavors staged vs stageless; compromiso por SMB con `psexec`; `migrate` a proceso x64, `hashdump` (SAM) y lectura de campos, `search`+`cat`; **troubleshooting real** (arquitectura x86→x64, `timed out` vs `unreachable`, "no session"=timing, IP que cambia); **lectura SOC** con EID de Sysmon y MITRE (T1021.002, T1003.001, T1055, T1070.001) |
 
 ## Cómo estudiar sin limitarse a copiar
 
