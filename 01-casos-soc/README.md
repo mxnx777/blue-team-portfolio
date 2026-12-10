@@ -11,6 +11,7 @@ Cada caso sigue la [plantilla estándar](PLANTILLA-CASO-SOC.md). Los casos nuevo
 | [LAB-SOC-2026-004](LAB-SOC-2026-004-triage-alertas-wazuh-falsos-positivos.md) | 2026-08-27 | Triage de alertas Wazuh: falsos positivos del propio agente | Laboratorio BLUELAB | T1087 · T1070.004 | Triage y clasificación de alertas SIEM |
 | [LAB-SOC-2026-005](LAB-SOC-2026-005-fuerza-bruta-smb-escalada-brecha-4732.md) | 2026-12-04 | Fuerza bruta SMB contra cuenta local, escalada a Administradores y brecha de auditoría (4732) | Laboratorio BLUELAB | T1046 · T1110.001 · T1098 | Cadena ataque→detección + detectar y corregir brecha de visibilidad |
 | [LAB-SOC-2026-006](LAB-SOC-2026-006-psexec-lateral-movement-defensa-en-profundidad.md) | 2026-12-09 | Movimiento lateral por PsExec frenado por defensa en profundidad (UAC remoto + Defender) y detección SMB en Wazuh | Laboratorio BLUELAB | T1021.002 | Validación de detección + defensa en profundidad + tuneo de Sysmon (EID 8/10) |
+| [LAB-SOC-2026-007](LAB-SOC-2026-007-eternalblue-ms17-010-deteccion.md) | 2026-12-10 | Explotación de EternalBlue (MS17-010) sobre SMBv1: cadena ofensiva observada y modelo de detección | TryHackMe (sala Blue) | T1210 · T1055 · T1003.002 · T1083 · T1110.002 | Cadena ofensiva→detección + mitigación de MS17-010 |
 
 ## Próximos casos (en preparación)
 
