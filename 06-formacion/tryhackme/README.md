@@ -1,6 +1,6 @@
 # Índice de estudio — TryHackMe · Blue Team / SOC N1
 
-**Actualizado:** 10 de diciembre de 2026 · **Rama:** `main`
+**Actualizado:** 12 de diciembre de 2026 · **Rama:** `main`
 
 Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se separan las prácticas realmente ejecutadas de los ejemplos propuestos para practicar más adelante. Cada documento incluye explicaciones, siglas, errores y preguntas para repaso.
 
@@ -24,6 +24,7 @@ Este directorio reúne las **guías detalladas ya subidas al repositorio**. Se s
 | 16 | [Metasploit (Introduction + Exploitation)](metasploit-guia-soc.md) | Ciclo completo de una intrusión (recon → identificar → `check` → explotar → `migrate` → post-explotación); msfconsole, EternalBlue y msfvenom (payload → handler → sesión); **lectura SOC** con IoCs (puerto 4444, T1003/T1055, firma SMBv1, descarga+ejecución de `.elf`); mentalidad de resolución de problemas |
 | 17 | [Metasploit: Meterpreter](metasploit-meterpreter-guia-soc.md) | Post-explotación in-memory: flavors staged vs stageless; compromiso por SMB con `psexec`; `migrate` a proceso x64, `hashdump` (SAM) y lectura de campos, `search`+`cat`; **troubleshooting real** (arquitectura x86→x64, `timed out` vs `unreachable`, "no session"=timing, IP que cambia); **lectura SOC** con EID de Sysmon y MITRE (T1021.002, T1003.001, T1055, T1070.001) |
 | 18 | [Blue (EternalBlue / MS17-010)](blue-eternalblue-guia-soc.md) | Cadena de explotación en clave defensiva (recon 445/SMBv1 → EternalBlue → shell_to_meterpreter → migrate x64/SYSTEM → hashdump SAM → John NT); búsqueda recursiva (`find` vs `dir /s /b`); mapa de prompts msf/meterpreter/cmd/kali; IoCs por fase, MITRE (T1210, T1055, T1003.002, T1083, T1110.002), caza Sysmon EID 8/10 y mitigación (parche MS17-010, baja SMBv1) |
+| 19 | [Web Application Basics](web-application-basics-guia-soc.md) | Fundamentos web en clave defensiva: anatomia de URL y mensajes HTTP; metodos (GET/POST/PUT/DELETE) y verb tampering; status codes como senales SOC (404 masivo = dir brute-force, 200 tras 401 = compromiso, 500 = inyeccion/DoS); headers de seguridad (CSP, HSTS, nosniff, Secure/HttpOnly) y securityheaders.io; practica de requests y Broken Access Control (OWASP #1) |
 
 ## Cómo estudiar sin limitarse a copiar
 
